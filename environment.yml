@@ -1,0 +1,12 @@
+name: post-cofolding
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - openmm
+  - pdbfixer
+  - pytest
+  - pip
+  - pip:
+    - pyrosetta-installer
